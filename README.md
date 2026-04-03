@@ -1,6 +1,6 @@
 ## Here4Trip Travel & Booking Platform UI
 
-![Here4Trip UI](./assets/here4trip.png)
+
 
 🔗 **Live Demo:** https://here4trip.com/  
 💻 **GitHub Repo:** https://github.com/your-username/here4trip-project
