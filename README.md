@@ -3,7 +3,7 @@
 
 
 🔗 **Live Demo:** https://here4trip.com/  
-💻 **GitHub Repo:** https://github.com/your-username/here4trip-project
+💻 **GitHub Repo:** https://github.com/ritesh637/Here4Trip-Travel-Booking-Platform-UI
 
 ---
 
